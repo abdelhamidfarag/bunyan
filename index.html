@@ -40,9 +40,19 @@ html{overflow-x:clip}
 .compare .knob{position:absolute;inset-block:0;inset-inline-start:var(--split);width:3px;background:#f4d274;z-index:2;pointer-events:none}.compare .knob:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:#f4d274;color:#143823;font-size:19px}
 #compareControl{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;touch-action:pan-y}.compare:focus-within{outline:3px solid #bd9133;outline-offset:3px}
 @media(max-width:650px){.compare-panel{padding:52px 6%}.service-illustration svg{height:61%}}
-</style>
+
+#reading-progress{position:fixed;inset:0 0 auto;height:3px;background:#d4a95a;z-index:100;transform:scaleX(0);transform-origin:right;pointer-events:none}[dir=ltr] #reading-progress{transform-origin:left}
+#roof-rain{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}.hero-content{z-index:2}
+.services-marquee{background:#d4a95a;color:#0a3524;overflow:hidden;font-weight:800;direction:ltr;padding:9px 0;font-size:12px}.services-marquee>div{display:flex;white-space:nowrap;width:max-content;animation:bunyan-ticker 40s linear infinite}.services-marquee span{padding:0 10px}
+.process-steps{position:relative}.process-steps:after{content:"";height:2px;position:absolute;bottom:0;inset-inline:0;background:#b58838;transform:scaleX(var(--walk,0));transform-origin:right}[dir=ltr] .process-steps:after{transform-origin:left}
+.bunyan-ripple{position:fixed;width:11px;height:11px;margin:-5.5px;border-radius:50%;border:2px solid #d4a95a;pointer-events:none;z-index:100}
+.service-illustration{transition:transform .28s}.service-illustration .dr{animation:bunyan-drop 1.9s ease-in infinite}.service-illustration .dr:nth-of-type(2){animation-delay:.45s}.service-illustration .dr:nth-of-type(3){animation-delay:.85s}.service-illustration .wv{animation:bunyan-shift 4s ease-in-out infinite}.service-illustration .bub{animation:bunyan-rise 3s ease-in-out infinite}.service-illustration .foam{transform-box:fill-box;transform-origin:center;animation:bunyan-pulse 2.7s ease-in-out infinite alternate}.service-illustration .scan{animation:bunyan-scan 4s ease-in-out infinite}.service-illustration .wet{transform-box:fill-box;transform-origin:center;animation:bunyan-pulse 3s ease-in-out infinite alternate}.service-illustration .brk{animation:bunyan-build 4s ease-out infinite}.compare .drip{animation:bunyan-drop 2.2s ease-in infinite}.compare .stain{transform-box:fill-box;transform-origin:center;animation:bunyan-pulse 3s ease-in-out infinite alternate}
+@keyframes bunyan-ticker{to{transform:translateX(-50%)}}@keyframes bunyan-drop{0%{translate:0 -16px;opacity:0}30%{opacity:1}100%{translate:0 45px;opacity:0}}@keyframes bunyan-rise{from{translate:0 12px;opacity:.3}to{translate:0 -40px;opacity:0}}@keyframes bunyan-pulse{from{scale:.86;opacity:.75}to{scale:1;opacity:1}}@keyframes bunyan-shift{50%{translate:-13px 0}}@keyframes bunyan-scan{50%{translate:-95px 0}}@keyframes bunyan-build{0%{opacity:.3}60%,100%{opacity:1}}
+
+.contact-section{background:var(--green);color:#fff;padding:100px 8%;display:grid;grid-template-columns:.85fr 1.15fr;gap:9%;position:relative;overflow:hidden}.contact-deco{position:absolute;width:450px;height:450px;border:1px solid rgba(208,177,104,.12);border-radius:50%;right:-180px;bottom:-250px;box-shadow:0 0 0 35px rgba(208,177,104,.035),0 0 0 70px rgba(208,177,104,.025)}.contact-copy{position:relative;z-index:1;align-self:center}.contact-copy h2{color:white}.contact-copy h2 em{color:var(--gold2)}.contact-copy>p{color:#c2d0c5;font-size:11px;line-height:2.4;max-width:370px;margin:18px 0 30px}.contact-note{display:flex;align-items:center;gap:13px;border-top:1px solid rgba(255,255,255,.15);padding-top:20px;max-width:370px}.contact-note span{color:var(--gold2);font-size:23px}.contact-note p{font-size:9px;color:#afc1b3;margin:0}.contact-form{position:relative;z-index:1;background:#fff;color:var(--ink);padding:36px 38px;box-shadow:0 20px 60px rgba(0,0,0,.13)}.form-top{display:flex;justify-content:space-between;color:var(--gold);font-size:9px}.form-top b{font:10px Manrope;color:#aab3aa}.contact-form h3{font-size:20px;color:var(--green);margin:10px 0 25px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-form label{display:block;margin-bottom:16px}.contact-form label>span{display:block;font-size:9px;color:#657268;margin-bottom:7px}.contact-form input:not([type=checkbox]),.contact-form select,.contact-form textarea{width:100%;border:1px solid #e1e6df;background:#fafbf8;padding:12px 13px;outline:0;color:var(--ink);font-size:10px;transition:border .2s}.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--gold)}.contact-form textarea{resize:vertical;min-height:100px}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#a5ada5}.consent{display:flex!important;align-items:center;gap:9px;margin:2px 0 17px!important}.consent input{accent-color:var(--green)}.consent span{margin:0!important;font-size:9px!important}.submit-btn{border:0;background:var(--green);color:#fff;width:100%;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;transition:.25s;font-size:11px}.submit-btn:hover{background:var(--gold);color:var(--green)}.submit-btn b{font-size:19px;font-weight:400}.submit-btn:disabled{opacity:.6;cursor:wait}.form-status{font-size:10px;margin:10px 0 0;min-height:20px}.form-status.success{color:#16824b}.form-status.error{color:#b13b32}.form-privacy{display:block;color:#9aa39a;font-size:8px;margin-top:7px}
+@media(max-width:700px){.contact-section{grid-template-columns:minmax(0,1fr);gap:26px;padding:60px 5%}.contact-form{padding:23px 18px}.contact-copy h2{font-size:clamp(31px,9vw,48px)}.contact-form .field-row{grid-template-columns:minmax(0,1fr);gap:0}.contact-form input,.contact-form select,.contact-form textarea{font-size:16px}}</style>
 <link href="logo.png" rel="icon"/></head>
-<body>
+<body><div aria-hidden="true" id="reading-progress"></div>
 <div class="topline"><span class="topline-dot"></span><span data-i18n="topline">حلول عزل تحمي مبناك وتمنحك راحة تدوم</span><span class="topline-right" data-i18n="toplineRight">جودة تبدأ من التفاصيل</span></div>
 <header class="header" id="top">
 <a aria-label="Bunyan Al Azl home" class="brand" href="#top"><img alt="شعار بنيان العزل" src="logo.png"/></a>
@@ -52,13 +62,13 @@ html{overflow-x:clip}
 <a data-i18n="navWhy" href="#why">لماذا بنيان؟</a><a data-i18n="compareNav" href="#proof">قبل وبعد</a>
 <a data-i18n="navProcess" href="#process">آلية العمل</a>
 <a data-i18n="navFaq" href="#faq">الأسئلة الشائعة</a>
-</nav>
-<div class="header-actions"><button aria-label="Switch language" class="lang-switch" type="button">EN <span>↗</span></button></div>
+<a data-i18n="footerContact" href="#contact">اطلب خدمة</a></nav>
+<div class="header-actions"><a class="header-cta" href="#contact"><span data-i18n="headerCta">اطلب معاينة</span><b>↙</b></a><button aria-label="Switch language" class="lang-switch" type="button">EN <span>↗</span></button></div>
 </header>
 <main>
 <section class="hero">
 <div aria-hidden="true" class="hero-photo"></div>
-<div class="hero-shade"></div>
+<div class="hero-shade"></div><canvas aria-hidden="true" id="roof-rain"></canvas>
 <div class="hero-content reveal">
 <div class="eyebrow"><i></i><span data-i18n="heroEyebrow">بنيان العزل · حلول متكاملة للمباني</span></div>
 <h1 data-i18n="heroTitle">احمِ مبناك اليوم،<br/><em>وارتَح لسنوات.</em></h1>
@@ -75,29 +85,29 @@ html{overflow-x:clip}
 <div class="trust-item"><b>02</b><span data-i18n="trust2">عزل حراري فعّال</span></div>
 <div class="trust-item"><b>03</b><span data-i18n="trust3">معالجة وترميم</span></div>
 <div class="trust-item"><b>04</b><span data-i18n="trust4">فحص قبل التنفيذ</span></div>
-</section>
+</section><div aria-hidden="true" class="services-marquee"><div id="service-ticker"><span data-i18n="ticker">عزل الأسطح ✦ عزل الخزانات ✦ عزل الفوم ✦ كشف التسربات ✦ الترميم ✦</span></div></div>
 <section class="section services-section" id="services">
 <div class="section-heading reveal"><div><div class="eyebrow dark"><i></i><span data-i18n="servicesEyebrow">ماذا نقدم؟</span></div><h2 data-i18n="servicesTitle">حلول تحمي استثمارك،<br/><em>من الأساس إلى السطح.</em></h2></div><p data-i18n="servicesIntro">كل مبنى له احتياجه. لذلك نبدأ بفهم المشكلة، ثم نختار طريقة المعالجة المناسبة وننفّذها بعناية.</p></div>
 <div class="service-grid">
 <article class="service-card reveal">
-<div aria-hidden="true" class="service-illustration"><svg preserveAspectRatio="xMidYMid meet" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><path d="M40 120L150 50l110 70z" fill="#b9d68a"></path><path d="M30 126Q150 -20 270 126" fill="none" stroke="#f0d393" stroke-linecap="round" stroke-width="5"></path><rect fill="#0b3b20" height="50" width="160" x="70" y="120"></rect><circle class="dr" cx="90" cy="20" r="6"></circle><circle class="dr" cx="150" cy="10" r="6"></circle><circle class="dr" cx="210" cy="20" r="6"></circle></svg></div>
-<div class="service-overlay"></div><div class="service-number">01 / 05</div><div class="service-info"><span data-i18n="serviceTag1">حماية المباني</span><h3 data-i18n="service1">عزل الأسطح</h3><p data-i18n="serviceDesc1">حلول عزل مائي وحراري تساعد على حماية السطح وتقليل فرص التسرب.</p></div>
+<div aria-hidden="true" class="service-illustration"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><path d="M40 120L150 50l110 70z" fill="#b9d68a"></path><path d="M30 126Q150 -20 270 126" fill="none" stroke="#f0d393" stroke-linecap="round" stroke-width="5"></path><rect fill="#0b3b20" height="50" width="160" x="70" y="120"></rect><circle class="dr" cx="90" cy="20" r="6"></circle><circle class="dr" cx="150" cy="10" r="6"></circle><circle class="dr" cx="210" cy="20" r="6"></circle></svg></div>
+<div class="service-overlay"><a class="service-link" data-service="عزل الأسطح" href="#contact"><span data-i18n="requestService">اطلب الخدمة</span><b>↙</b></a></div><div class="service-number">01 / 05</div><div class="service-info"><span data-i18n="serviceTag1">حماية المباني</span><h3 data-i18n="service1">عزل الأسطح</h3><p data-i18n="serviceDesc1">حلول عزل مائي وحراري تساعد على حماية السطح وتقليل فرص التسرب.</p></div>
 </article>
 <article class="service-card reveal">
-<div aria-hidden="true" class="service-illustration"><svg preserveAspectRatio="xMidYMid meet" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="125" rx="26" stroke="#f0d393" stroke-width="4" width="130" x="85" y="25"></rect><clippath id="tk"><rect height="117" rx="22" width="122" x="89" y="29"></rect></clippath><g clip-path="url(#tk)"><g class="wv"><path d="M-300 80q37-24 75 0t75 0t75 0t75 0t75 0t75 0t75 0t75 0V160H-300z" fill="#4c8a35"></path></g><circle class="bub" cx="130" cy="140" r="5"></circle><circle class="bub" cx="170" cy="140" r="4" style="animation-delay:1s"></circle><circle class="bub" cx="190" cy="140" r="6" style="animation-delay:2s"></circle></g></svg></div>
-<div class="service-overlay"></div><div class="service-number">02 / 05</div><div class="service-info"><span data-i18n="serviceTag2">حماية المياه</span><h3 data-i18n="service2">عزل الخزانات</h3><p data-i18n="serviceDesc2">عزل داخلي وخارجي وفق حالة الخزان وطبيعة الاستخدام.</p></div>
+<div aria-hidden="true" class="service-illustration"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="125" rx="26" stroke="#f0d393" stroke-width="4" width="130" x="85" y="25"></rect><clippath id="tk"><rect height="117" rx="22" width="122" x="89" y="29"></rect></clippath><g clip-path="url(#tk)"><g class="wv"><path d="M-300 80q37-24 75 0t75 0t75 0t75 0t75 0t75 0t75 0t75 0V160H-300z" fill="#4c8a35"></path></g><circle class="bub" cx="130" cy="140" r="5"></circle><circle class="bub" cx="170" cy="140" r="4" style="animation-delay:1s"></circle><circle class="bub" cx="190" cy="140" r="6" style="animation-delay:2s"></circle></g></svg></div>
+<div class="service-overlay"><a class="service-link" data-service="عزل الخزانات" href="#contact"><span data-i18n="requestService">اطلب الخدمة</span><b>↙</b></a></div><div class="service-number">02 / 05</div><div class="service-info"><span data-i18n="serviceTag2">حماية المياه</span><h3 data-i18n="service2">عزل الخزانات</h3><p data-i18n="serviceDesc2">عزل داخلي وخارجي وفق حالة الخزان وطبيعة الاستخدام.</p></div>
 </article>
 <article class="service-card reveal">
-<div aria-hidden="true" class="service-illustration"><svg preserveAspectRatio="xMidYMid meet" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="170" width="150" x="150" y="0"></rect><circle class="foam" cx="175" cy="40" r="22"></circle><circle class="foam" cx="215" cy="85" r="28" style="animation-delay:.6s"></circle><circle class="foam" cx="180" cy="130" r="24" style="animation-delay:1.2s"></circle><circle class="foam" cx="255" cy="45" r="20" style="animation-delay:1.8s"></circle><circle class="foam" cx="262" cy="128" r="22" style="animation-delay:2.2s"></circle><path d="M40 150l80-70" stroke="#f0d393" stroke-linecap="round" stroke-width="10"></path><circle cx="125" cy="76" fill="#d4a95a" r="9"></circle></svg></div>
-<div class="service-overlay"></div><div class="service-number">03 / 05</div><div class="service-info"><span data-i18n="serviceTag3">عزل متكامل</span><h3 data-i18n="service3">عزل الفوم</h3><p data-i18n="serviceDesc3">تغطية متجانسة للأسطح للمساعدة في العزل الحراري والمائي.</p></div>
+<div aria-hidden="true" class="service-illustration"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="170" width="150" x="150" y="0"></rect><circle class="foam" cx="175" cy="40" r="22"></circle><circle class="foam" cx="215" cy="85" r="28" style="animation-delay:.6s"></circle><circle class="foam" cx="180" cy="130" r="24" style="animation-delay:1.2s"></circle><circle class="foam" cx="255" cy="45" r="20" style="animation-delay:1.8s"></circle><circle class="foam" cx="262" cy="128" r="22" style="animation-delay:2.2s"></circle><path d="M40 150l80-70" stroke="#f0d393" stroke-linecap="round" stroke-width="10"></path><circle cx="125" cy="76" fill="#d4a95a" r="9"></circle></svg></div>
+<div class="service-overlay"><a class="service-link" data-service="عزل الفوم" href="#contact"><span data-i18n="requestService">اطلب الخدمة</span><b>↙</b></a></div><div class="service-number">03 / 05</div><div class="service-info"><span data-i18n="serviceTag3">عزل متكامل</span><h3 data-i18n="service3">عزل الفوم</h3><p data-i18n="serviceDesc3">تغطية متجانسة للأسطح للمساعدة في العزل الحراري والمائي.</p></div>
 </article>
 <article class="service-card reveal">
-<div aria-hidden="true" class="service-illustration"><svg preserveAspectRatio="xMidYMid meet" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="100" rx="8" width="220" x="40" y="35"></rect><path d="M40 100h220" stroke="#4c8a35" stroke-width="10"></path><circle class="wet" cx="110" cy="100" fill="#5aa0c8" r="14"></circle><g class="scan"><circle cx="230" cy="100" fill="#ffffff22" r="34" stroke="#f0d393" stroke-width="5"></circle><path d="M254 124l30 30" stroke="#f0d393" stroke-linecap="round" stroke-width="8"></path></g></svg></div>
-<div class="service-overlay"></div><div class="service-number">04 / 05</div><div class="service-info"><span data-i18n="serviceTag4">تحديد مصدر المشكلة</span><h3 data-i18n="service4">كشف التسربات</h3><p data-i18n="serviceDesc4">فحص لتحديد مصدر التسرب وتوجيه المعالجة إلى المكان الصحيح.</p></div>
+<div aria-hidden="true" class="service-illustration"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><rect fill="#0b3b20" height="100" rx="8" width="220" x="40" y="35"></rect><path d="M40 100h220" stroke="#4c8a35" stroke-width="10"></path><circle class="wet" cx="110" cy="100" fill="#5aa0c8" r="14"></circle><g class="scan"><circle cx="230" cy="100" fill="#ffffff22" r="34" stroke="#f0d393" stroke-width="5"></circle><path d="M254 124l30 30" stroke="#f0d393" stroke-linecap="round" stroke-width="8"></path></g></svg></div>
+<div class="service-overlay"><a class="service-link" data-service="كشف التسربات" href="#contact"><span data-i18n="requestService">اطلب الخدمة</span><b>↙</b></a></div><div class="service-number">04 / 05</div><div class="service-info"><span data-i18n="serviceTag4">تحديد مصدر المشكلة</span><h3 data-i18n="service4">كشف التسربات</h3><p data-i18n="serviceDesc4">فحص لتحديد مصدر التسرب وتوجيه المعالجة إلى المكان الصحيح.</p></div>
 </article>
 <article class="service-card reveal">
-<div aria-hidden="true" class="service-illustration"><svg preserveAspectRatio="xMidYMid meet" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><g><rect class="brk" height="26" rx="3" width="95" x="50" y="30"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.3s" width="95" x="150" y="30"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.6s" width="95" x="30" y="62"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.9s" width="95" x="130" y="62"></rect><rect class="brk" height="26" rx="3" style="animation-delay:1.2s" width="95" x="50" y="94"></rect><rect class="brk" height="26" rx="3" style="animation-delay:1.5s" width="95" x="150" y="94"></rect></g></svg></div>
-<div class="service-overlay"></div><div class="service-number">05 / 05</div><div class="service-info"><span data-i18n="serviceTag5">إعادة التأهيل</span><h3 data-i18n="service5">الترميم</h3><p data-i18n="serviceDesc5">معالجة التلف وإعادة تأهيل الأجزاء المتضررة بعناية.</p></div>
+<div aria-hidden="true" class="service-illustration"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 300 170"><g><rect class="brk" height="26" rx="3" width="95" x="50" y="30"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.3s" width="95" x="150" y="30"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.6s" width="95" x="30" y="62"></rect><rect class="brk" height="26" rx="3" style="animation-delay:.9s" width="95" x="130" y="62"></rect><rect class="brk" height="26" rx="3" style="animation-delay:1.2s" width="95" x="50" y="94"></rect><rect class="brk" height="26" rx="3" style="animation-delay:1.5s" width="95" x="150" y="94"></rect></g></svg></div>
+<div class="service-overlay"><a class="service-link" data-service="الترميم" href="#contact"><span data-i18n="requestService">اطلب الخدمة</span><b>↙</b></a></div><div class="service-number">05 / 05</div><div class="service-info"><span data-i18n="serviceTag5">إعادة التأهيل</span><h3 data-i18n="service5">الترميم</h3><p data-i18n="serviceDesc5">معالجة التلف وإعادة تأهيل الأجزاء المتضررة بعناية.</p></div>
 </article>
 </div>
 </section>
@@ -110,7 +120,6 @@ html{overflow-x:clip}
 <div class="benefit"><span class="benefit-icon">◈</span><div><h4 data-i18n="benefit2">اختيار النظام المناسب</h4><p data-i18n="benefitDesc2">نراعي نوع السطح أو الخزان وظروف الموقع.</p></div><b>02</b></div>
 <div class="benefit"><span class="benefit-icon">✓</span><div><h4 data-i18n="benefit3">تنفيذ باهتمام بالتفاصيل</h4><p data-i18n="benefitDesc3">عناية بالتجهيز والتطبيق والتشطيب النهائي.</p></div><b>03</b></div>
 </div>
-
 </div>
 </section>
 <section class="process-section" id="process">
@@ -128,34 +137,52 @@ html{overflow-x:clip}
 <details><summary data-i18n="faq1">كيف أعرف نوع العزل المناسب لمبناي؟<span>＋</span></summary><p data-i18n="faqA1">يعتمد الاختيار على نوع السطح أو الخزان وحالته والهدف من العزل. المعاينة أول خطوة لتحديد الحل المناسب.</p></details>
 <details><summary data-i18n="faq2">هل يمكن طلب كشف تسرب قبل أعمال الترميم؟<span>＋</span></summary><p data-i18n="faqA2">نعم، تحديد مصدر المشكلة خطوة مهمة قبل اختيار طريقة المعالجة أو الترميم.</p></details>
 <details><summary data-i18n="faq3">هل عزل الفوم مناسب لكل الأسطح؟<span>＋</span></summary><p data-i18n="faqA3">تتحدد ملاءمته بعد معرفة حالة السطح وتجهيزه وظروف الموقع، لذلك يفضّل تقييم الحالة أولًا.</p></details>
-
 </div>
 </section>
-
-</main>
-<footer class="footer"><div class="footer-brand"><img alt="بنيان العزل" src="logo.png"/><p data-i18n="footerText">بنيان العزل — حلول متكاملة للعزل وكشف التسربات والترميم.</p></div><div class="footer-links"><a data-i18n="navServices" href="#services">خدماتنا</a><a data-i18n="navWhy" href="#why">لماذا بنيان؟</a></div><div class="footer-bottom"><span>© <span id="year"></span> BUNYAN AL AZL</span><span data-i18n="rights">جميع الحقوق محفوظة</span><a data-i18n="backTop" href="#top">العودة للأعلى ↑</a></div></footer>
+<section class="contact-section" id="contact"><div class="contact-deco"></div><div class="contact-copy reveal"><div class="eyebrow"><i></i><span data-i18n="contactEyebrow">خطوتك الأولى تبدأ هنا</span></div><h2 data-i18n="contactTitle">خلّ حماية مبناك<br/><em>علينا.</em></h2><p data-i18n="contactText">أرسل تفاصيل طلبك، وسنراجعها ونتواصل معك عبر البريد أو بيانات التواصل التي تتركها في النموذج.</p><div class="contact-note"><span>✳</span><p data-i18n="contactNote">كل ما كانت تفاصيلك أوضح، قدرنا نفهم احتياجك بشكل أفضل.</p></div></div>
+<form action="https://formsubmit.co/abdfarag1110@gmail.com" class="contact-form reveal" id="contactForm" method="post">
+<div class="form-top"><span data-i18n="formLabel">نموذج طلب خدمة</span><b>01 — 04</b></div>
+<h3 data-i18n="formTitle">خلّنا نعرف كيف نساعدك</h3>
+<div class="field-row"><label><span data-i18n="nameLabel">الاسم الكامل</span><input autocomplete="name" name="name" placeholder="الاسم" required=""/></label><label><span data-i18n="emailLabel">البريد الإلكتروني</span><input autocomplete="email" name="email" placeholder="name@email.com" required="" type="email"/></label></div>
+<div class="field-row"><label><span data-i18n="phoneLabel">رقم التواصل</span><input autocomplete="tel" name="phone" placeholder="+966" type="tel"/></label><label><span data-i18n="serviceLabel">الخدمة المطلوبة</span><select name="service" required=""><option data-i18n="selectService" value="">اختر الخدمة</option><option value="عزل الأسطح">عزل الأسطح</option><option value="عزل الخزانات">عزل الخزانات</option><option value="عزل الفوم">عزل الفوم</option><option value="كشف التسربات">كشف التسربات</option><option value="الترميم">الترميم</option><option value="أخرى">أخرى</option></select></label></div>
+<label class="full-field"><span data-i18n="messageLabel">تفاصيل الطلب</span><textarea name="message" placeholder="اكتب لنا وصفًا مختصرًا للموقع أو المشكلة..." required="" rows="4"></textarea></label>
+<label class="consent"><input name="consent" required="" type="checkbox" value="accepted"/><span data-i18n="consent">أوافق على استخدام بياناتي للتواصل بخصوص هذا الطلب.</span></label>
+<button class="submit-btn" type="submit"><span data-i18n="sendButton">إرسال الطلب</span><b>↙</b></button>
+<p aria-live="polite" class="form-status" id="formStatus" role="status"></p>
+<small class="form-privacy" data-i18n="privacy">يُرسل طلبك عبر FormSubmit إلى بنيان العزل.</small>
+<input aria-hidden="true" autocomplete="off" hidden="" name="_honey" tabindex="-1" type="text"/></form>
+</section></main>
+<footer class="footer"><div class="footer-brand"><img alt="بنيان العزل" src="logo.png"/><p data-i18n="footerText">بنيان العزل — حلول متكاملة للعزل وكشف التسربات والترميم.</p></div><div class="footer-links"><a data-i18n="navServices" href="#services">خدماتنا</a><a data-i18n="navWhy" href="#why">لماذا بنيان؟</a><a data-i18n="footerContact" href="#contact">اطلب خدمة</a></div><div class="footer-bottom"><span>© <span id="year"></span> BUNYAN AL AZL</span><span data-i18n="rights">جميع الحقوق محفوظة</span><a data-i18n="backTop" href="#top">العودة للأعلى ↑</a></div></footer>
 <script>const translations = {
   en: {
     topline:"Integrated insulation solutions for lasting building protection",toplineRight:"Quality lives in the details",navServices:"Services",navWhy:"Why Bunyan?",navProcess:"Our process",navFaq:"FAQs",headerCta:"Request an inspection",
     heroEyebrow:"BUNYAN AL AZL · COMPLETE BUILDING SOLUTIONS",heroTitle:"Protect your building today,<br><em>enjoy peace for years.</em>",heroCopy:"From roof and tank waterproofing to foam insulation, leak detection and restoration; we deliver carefully considered solutions that protect your property.",heroButton:"Request a service",explore:"Explore our services",proofTitle:"Details make the difference",proofText:"Careful inspection · Professional execution · Quality finishing",scroll:"SCROLL TO EXPLORE",
     trustIntro:"Specialized solutions for every part of your building",trust1:"Water leak protection",trust2:"Effective thermal insulation",trust3:"Repair & restoration",trust4:"Assessment before work",
     servicesEyebrow:"WHAT WE DO",servicesTitle:"Solutions that protect your investment,<br><em>from foundation to rooftop.</em>",servicesIntro:"Every building has different needs. We understand the issue, recommend a suitable approach and carry out the work with care.",
+    requestService:"Request this service",footerContact:"Request a service",sending:"Sending…",
     serviceTag1:"BUILDING PROTECTION",service1:"Roof insulation",serviceDesc1:"Waterproofing and thermal solutions that help protect your roof and reduce the risk of leaks.",serviceTag2:"WATER PROTECTION",service2:"Water tank insulation",serviceDesc2:"Internal and external tank insulation based on its condition and use.",serviceTag3:"COMPLETE INSULATION",service3:"Foam insulation",serviceDesc3:"Seamless roof coverage to support thermal and waterproofing performance.",serviceTag4:"FIND THE SOURCE",service4:"Leak detection",serviceDesc4:"Inspection to identify the source of a leak and guide the right repair.",serviceTag5:"REHABILITATION",service5:"Restoration",serviceDesc5:"Repairing damage and carefully restoring affected building areas.",requestService:"Request this service",
     imageCaption:"Quality work from the first step",whyEyebrow:"THE RIGHT CHOICE MATTERS",whyTitle:"More than insulation…<br><em>it is building protection.</em>",whyCopy:"The right solution starts with the right assessment. We pay attention to site conditions, explain the work and care about execution and finishing.",benefit1:"Understand the issue first",benefitDesc1:"We assess the condition before recommending a solution.",benefit2:"Choose the right system",benefitDesc2:"We consider the roof or tank type and site conditions.",benefit3:"Detail-focused execution",benefitDesc3:"Careful preparation, application and final finishing.",talkCta:"Let's assess your needs",
     processEyebrow:"A CLEAR PROCESS",processTitle:"From assessment to execution…<br><em>clear steps.</em>",processIntro:"We make every stage clear and straightforward.",step1:"Site assessment",stepDesc1:"We inspect the building and understand the issue.",step2:"Review the situation",stepDesc2:"We review the details and determine inspection requirements.",step3:"Define the solution",stepDesc3:"We explain the proposed approach and required details.",step4:"Execution & follow-up",stepDesc4:"The work is completed with care for details and finishing.",
     quote:"Strong buildings begin with protection<br>you may not see… but feel.",quoteCta:"Start your request",faqEyebrow:"HAVE A QUESTION?",faqTitle:"Answers to help you<br><em>decide with confidence.</em>",faqIntro:"A few common questions about insulation and repair services.",faq1:"How do I know which insulation suits my building?",faqA1:"It depends on the roof or tank, its condition and the purpose of insulation. An assessment helps identify the right next step.",faq2:"Can I request leak detection before restoration?",faqA2:"Yes. Identifying the source of the problem is an important step before choosing a repair or restoration method.",faq3:"Is foam insulation suitable for every roof?",faqA3:"Suitability depends on the roof condition, preparation and site requirements. An assessment is recommended first.",
-    footerText:"Bunyan Al Azl — integrated insulation, leak detection and restoration solutions.",rights:"All rights reserved",backTop:"Back to top ↑",compareKicker:"ILLUSTRATION",compareTitle:"Before and after waterproofing",compareNote:"Move the slider to compare both sides of the illustration.",compareNav:"Before & after",compareAfter:"After",compareBefore:"Before"
+    contactEyebrow:"YOUR FIRST STEP STARTS HERE",contactTitle:"Let us take care of<br><em>your building.</em>",contactText:"Send us your request details. We will review them and follow up using the email or contact details you provide.",contactNote:"The clearer the details, the better we can understand what you need.",formLabel:"SERVICE REQUEST FORM",formTitle:"Tell us how we can help",nameLabel:"Full name",emailLabel:"Email address",phoneLabel:"Contact number",serviceLabel:"Service required",selectService:"Choose a service",messageLabel:"Request details",consent:"I agree to be contacted about this request.",sendButton:"Send request",privacy:"FormSubmit sends your request to Bunyan Al Azl.",
+    ticker:"Roof waterproofing ✦ Tank insulation ✦ Foam insulation ✦ Leak detection ✦ Restoration ✦",footerText:"Bunyan Al Azl — integrated insulation, leak detection and restoration solutions.",rights:"All rights reserved",backTop:"Back to top ↑",compareKicker:"ILLUSTRATION",compareTitle:"Before and after waterproofing",compareNote:"Move the slider to compare both sides of the illustration.",compareNav:"Before & after",compareAfter:"After",compareBefore:"Before"
   },
   ar: null
 };
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const ticker=document.getElementById('service-ticker');ticker.innerHTML=ticker.innerHTML.repeat(8);
 const arText = {};
 document.querySelectorAll("[data-i18n]").forEach(el=>{arText[el.dataset.i18n]=el.innerHTML;});
 let currentLang="ar";
 const langBtn=document.querySelector(".lang-switch");
 function setLanguage(lang){
   currentLang=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.body.dir=lang==="ar"?"rtl":"ltr";
-  document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(lang==="ar"){if(arText[key]!==undefined)el.innerHTML=arText[key];}else if(translations.en[key]!==undefined){el.innerHTML=translations.en[key];}});
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(lang==="ar"){if(arText[key]!==undefined)el.innerHTML=arText[key];}else if(translations.en[key]!==undefined){el.innerHTML=translations.en[key];}if(!reduceMotion.matches && !el.closest('.services-marquee'))el.animate([{opacity:.55,translate:'0 6px'},{opacity:1,translate:'0 0'}],{duration:320,easing:'ease-out'});});
   document.getElementById("compareControl").setAttribute("aria-label",lang==="ar"?"مقارنة قبل العزل وبعده":"Compare before and after waterproofing");
+  document.querySelector('input[name="name"]').placeholder=lang==='ar'?'الاسم':'Full name';
+  document.querySelector('textarea[name="message"]').placeholder=lang==='ar'?'اكتب وصفًا مختصرًا للمشكلة':'Briefly describe the problem';
+  const labels=lang==='ar'?['عزل الأسطح','عزل الخزانات','عزل الفوم','كشف التسربات','الترميم','أخرى']:['Roof insulation','Water tank insulation','Foam insulation','Leak detection','Restoration','Other'];
+  [...document.querySelector('select[name="service"]').options].slice(1).forEach((el,i)=>el.textContent=labels[i]);
   langBtn.innerHTML=lang==="ar"?'EN <span>↗</span>':'عربي <span>↗</span>';
   document.querySelector(".menu-toggle").setAttribute("aria-label",lang==="ar"?"فتح القائمة":"Open menu");
 }
@@ -171,6 +198,49 @@ document.getElementById("year").textContent=new Date().getFullYear();
 const comparison=document.getElementById("cmp"), range=document.getElementById("compareControl");
 const drawCompare=()=>comparison.style.setProperty("--split",`${range.value}%`);
 range.addEventListener("input",drawCompare);drawCompare();
+
+const progress=document.getElementById('reading-progress'), steps=document.querySelector('.process-steps');
+let scrollFrame=0;
+const updateProgress=()=>{scrollFrame=0;const root=document.documentElement;progress.style.transform=`scaleX(${scrollY/Math.max(root.scrollHeight-innerHeight,1)})`;const r=steps.getBoundingClientRect();steps.style.setProperty('--walk',Math.max(0,Math.min(1,(innerHeight*.8-r.top)/Math.max(r.height,1))));};
+addEventListener('scroll',()=>{if(!scrollFrame)scrollFrame=requestAnimationFrame(updateProgress);},{passive:true});addEventListener('resize',updateProgress);updateProgress();
+addEventListener('pointerdown',e=>{if(reduceMotion.matches)return;for(let i=0;i<2;i++){const ring=document.body.appendChild(document.createElement('i'));ring.className='bunyan-ripple';ring.style.left=`${e.clientX}px`;ring.style.top=`${e.clientY}px`;ring.animate([{transform:'scale(1)',opacity:.8},{transform:`scale(${i?7:4})`,opacity:0}],{duration:650+250*i,easing:'ease-out'}).onfinish=()=>ring.remove();}});
+for(const card of document.querySelectorAll('.service-card')){
+ const drawing=card.querySelector('.service-illustration');
+ card.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||reduceMotion.matches)return;const r=card.getBoundingClientRect();drawing.style.transform=`perspective(800px) rotateX(${-(e.clientY-r.top-r.height/2)/r.height*8}deg) rotateY(${(e.clientX-r.left-r.width/2)/r.width*8}deg)`;});
+ card.addEventListener('pointerleave',()=>drawing.style.transform='');
+}
+if(!reduceMotion.matches){let playing=true;const stop=()=>{playing=false;drawCompare();};for(const event of ['pointerdown','focus','input'])range.addEventListener(event,stop,{once:true}); const watch=new IntersectionObserver(([e])=>{if(e.isIntersecting){watch.disconnect();const started=performance.now();const animate=n=>{if(!playing)return;const elapsed=n-started;range.value=Math.round(50+23*Math.sin(elapsed/760));drawCompare();if(elapsed<4900)requestAnimationFrame(animate);else{range.value=50;drawCompare();}};requestAnimationFrame(animate);}});watch.observe(comparison);}
+const c=document.getElementById('roof-rain'),x=c.getContext('2d'),P=[],S=[];let W,H,on=0,mx=-999,my=-999;
+const size=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight};size();addEventListener('resize',size);
+c.parentNode.onpointermove=e=>{const b=c.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top};
+const ry=px=>H*.8-Math.abs(px-W/2)*.28;
+const frame=()=>{x.clearRect(0,0,W,H);if(P.length<70)P.push({x:Math.random()*W,y:-10,v:3+Math.random()*3});
+x.strokeStyle='#d4a95a';x.lineWidth=4;x.lineCap='round';x.shadowColor='#d4a95a';x.shadowBlur=14;x.beginPath();x.moveTo(0,ry(0));x.lineTo(W/2,ry(W/2));x.lineTo(W,ry(W));x.stroke();x.shadowBlur=0;
+x.strokeStyle='#b9d68a';x.lineWidth=2;for(let i=P.length;i--;){const d=P[i],dx=d.x-mx,dy=d.y-my;if(dx*dx+dy*dy<4900){d.x+=dx>0?5:-5}d.y+=d.v;x.beginPath();x.moveTo(d.x,d.y-9);x.lineTo(d.x,d.y);x.stroke();if(d.y>=ry(d.x)){for(let k=0;k<4;k++)S.push({x:d.x,y:ry(d.x),vx:(Math.random()-.5)*4,vy:-2-Math.random()*3,l:1});P.splice(i,1)}}
+x.fillStyle='#f0d393';for(let i=S.length;i--;){const s=S[i];s.x+=s.vx;s.y+=s.vy;s.vy+=.2;s.l-=.03;x.globalAlpha=Math.max(s.l,0);x.fillRect(s.x,s.y,2.5,2.5);if(s.l<=0)S.splice(i,1)}x.globalAlpha=1;
+if(on&&!reduceMotion.matches)requestAnimationFrame(frame)};
+new IntersectionObserver(([e])=>{const w=on;on=e.isIntersecting;if(on&&!w)frame()}).observe(c);frame();
+
+const form=document.getElementById('contactForm'),status=document.getElementById('formStatus'),submit=form.querySelector('button[type="submit"]'),serviceSelect=form.querySelector('select');
+for(const link of document.querySelectorAll('.service-link'))link.addEventListener('click',()=>{serviceSelect.value=link.dataset.service;});
+form.addEventListener('submit',async event=>{
+ event.preventDefault();if(!form.reportValidity())return;
+ const isAr=()=>currentLang==='ar', caption=submit.querySelector('span');
+ submit.disabled=true;caption.textContent=isAr()?'جارٍ الإرسال…':'Sending…';status.textContent='';status.className='form-status';
+ const data=Object.fromEntries(new FormData(form).entries());
+ data._subject='طلب خدمة جديد — بنيان العزل';data._template='table';data._captcha='false';
+ try{
+  const endpoint=new URL(form.action);endpoint.pathname='/ajax'+endpoint.pathname;
+  const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json(); const message=String(result.message??'');
+  if(/activat|confirm|verif.*email/i.test(message)){
+   status.classList.add('error');status.textContent=isAr()?'استقبال الطلبات بانتظار تفعيل البريد.':'Email confirmation is still pending.';return;
+  }
+  if(!response.ok || ![true,'true'].includes(result.success))throw new Error('Submission rejected');
+  status.classList.add('success');status.textContent=isAr()?'تم إرسال طلبك. شكرًا لك!':'Your request was submitted. Thank you!';form.reset();
+ }catch(error){status.classList.add('error');status.textContent=isAr()?'تعذر إرسال الطلب الآن. حاول مرة أخرى بعد قليل.':'We could not send your request. Please try again later.';}
+ finally{submit.disabled=false;caption.textContent=isAr()?'إرسال الطلب':'Send request';}
+});
 </script>
 </body>
 </html>
