@@ -26,18 +26,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Structured Data (Accurate, No Fabricated Credentials) -->
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "بنيان العزل | BUNYAN AL AZL",
-    "alternateName": "BUNYAN AL AZL",
-    "url": "https://abdelhamidfarag.github.io/bunyan/",
-    "email": "abdfarag1110@gmail.com",
-    "description": "خدمات متخصصة في عزل الأسطح، عزل الخزانات، عزل الفوم، كشف التسربات، وترميم المباني.",
-    "areaServed": "SA",
-    "knowsAbout": ["عزل الأسطح","عزل الخزانات","عزل الفوم","كشف التسربات","ترميم المباني"]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "بنيان العزل | BUNYAN AL AZL",
+  "alternateName": "BUNYAN AL AZL",
+  "url": "https://abdelhamidfarag.github.io/bunyan/",
+  "description": "خدمات متخصصة في عزل الأسطح، عزل الخزانات، عزل الفوم، كشف التسربات، وترميم المباني.",
+  "areaServed": "SA",
+  "knowsAbout": [
+    "عزل الأسطح",
+    "عزل الخزانات",
+    "عزل الفوم",
+    "كشف التسربات",
+    "ترميم المباني"
+  ]
+}
+</script>
 <!-- ==================== STYLES ==================== -->
 <style>
     /* ===== DESIGN SYSTEM ===== */
@@ -129,7 +134,7 @@
     .hero-title{font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:800;line-height:1.18;margin-bottom:1.5rem;letter-spacing:-.01em}
     .hero-subtitle{font-size:clamp(1.05rem,2vw,1.25rem);color:rgba(255,255,255,.86);max-width:640px;margin-bottom:2.5rem;font-weight:300}
     .hero-cta-group{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:3.5rem}
-    .hero-meta-bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
+    .hero-meta-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
     .hero-meta-item{display:flex;flex-direction:column;gap:.25rem}
     .meta-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-soft)}
     .meta-value,.meta-email{font-size:.95rem;font-weight:600;color:var(--white)}
@@ -327,7 +332,6 @@
       .gallery-tall img{min-height:280px}
     }
     
-#formFallback:not([hidden]){display:inline-block;margin-block-end:1rem;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -355,7 +359,6 @@
 <button aria-label="تبديل اللغة" class="lang-switch" id="langSwitch" type="button">
 <span class="lang-active">EN</span>
 </button>
-
 <button aria-controls="mobileDrawer" aria-expanded="false" aria-label="القائمة" class="mobile-toggle" id="mobileToggle" type="button">
 <span></span><span></span><span></span>
 </button>
@@ -391,7 +394,6 @@
           حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.
         </p>
 <div class="hero-cta-group reveal">
-
 <a class="btn btn-outline-light" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
 </div>
 <div class="hero-meta-bar reveal">
@@ -403,10 +405,7 @@
 <span class="meta-label" data-i18n="hero.meta2Label">مجالات التخصص</span>
 <span class="meta-value" data-i18n="hero.meta2Value">أسطح • خزانات • فوم • تسربات • ترميم</span>
 </div>
-<div class="hero-meta-item">
-<span class="meta-label" data-i18n="hero.meta3Label">التواصل المباشر</span>
-<a class="meta-email" href="mailto:abdfarag1110@gmail.com">abdfarag1110@gmail.com</a>
-</div>
+
 </div>
 </div>
 </section>
@@ -448,7 +447,6 @@
 <li data-i18n="service.roof.p3">تحضير وتنظيف ومعالجة السطح قبل التطبيق</li>
 <li data-i18n="service.roof.p4">اختيار نظام العزل الملائم لنوع السطح</li>
 </ul>
-
 </div>
 </article>
 <!-- SERVICE 02: TANK -->
@@ -479,7 +477,6 @@
 <li data-i18n="service.tank.p3">اختيار المواد الملائمة لطبيعة الخزان</li>
 <li data-i18n="service.tank.p4">الحماية من تسرب المياه والرطوبة</li>
 </ul>
-
 </div>
 </article>
 <!-- SERVICE 03: FOAM -->
@@ -513,7 +510,6 @@
 <li data-i18n="service.foam.p3">تغطية متجانسة بدون فواصل</li>
 <li data-i18n="service.foam.p4">تحضير السطح والتطبيق الاحترافي</li>
 </ul>
-
 </div>
 </div>
 </article>
@@ -545,7 +541,6 @@
 <li data-i18n="service.leak.p3">تشخيص واضح قبل التنفيذ</li>
 <li data-i18n="service.leak.p4">توصيات إصلاح ملائمة لطبيعة التسرب</li>
 </ul>
-
 </div>
 </article>
 <!-- SERVICE 05: RESTORATION -->
@@ -576,7 +571,6 @@
 <li data-i18n="service.restoration.p3">تنفيذ أعمال الترميم بدقة</li>
 <li data-i18n="service.restoration.p4">جودة تشطيب نهائية متقنة</li>
 </ul>
-
 </div>
 </article>
 </div>
@@ -756,15 +750,7 @@
 <p data-i18n="faq.a5">عند ظهور تشققات في الخرسانة أو تقشر في اللياسة أو تدهور أسطح المباني بسبب الرطوبة أو الإهمال، حيث يتم تقييم الضرر وإصلاحه وإعادة التشطيب.</p>
 </div>
 </div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-question" type="button">
-<span data-i18n="faq.q6">كيف أطلب معاينة أو عرض سعر؟</span>
-<span class="faq-icon"></span>
-</button>
-<div class="faq-answer">
-<p data-i18n="faq.a6">يمكنك تعبئة نموذج طلب المعاينة في الموقع أدناه واختيار الخدمة المطلوبة، وسنعاود التواصل معك عبر البريد الإلكتروني أو الهاتف إن تم تزويدنا به.</p>
-</div>
-</div>
+
 <div class="faq-item">
 <button aria-expanded="false" class="faq-question" type="button">
 <span data-i18n="faq.q7">ما هي المعلومات المطلوبة لتقدير نطاق العمل؟</span>
@@ -787,75 +773,7 @@
 </div>
 </section>
 <!-- ==================== CONTACT ==================== -->
-<section class="contact-section" id="contact">
-<div class="container">
-<div class="contact-grid">
-<div class="contact-info">
-<span class="section-index">06 / <span data-i18n="contact.tag">تواصل معنا</span></span>
-<h2 class="section-title" data-i18n="contact.heading">اطلب معاينة أو استشارة لموقعك</h2>
-<p class="contact-lead" data-i18n="contact.lead">
-              أرسل تفاصيل الموقع والخدمة المطلوبة وسيتواصل معك فريق بنيان العزل لمناقشة الخطوات التالية.
-            </p>
-<div class="contact-direct-card">
-<span class="direct-label" data-i18n="contact.emailLabel">البريد الإلكتروني للاستفسارات</span>
-<a class="direct-email" href="mailto:abdfarag1110@gmail.com">abdfarag1110@gmail.com</a>
-</div>
-</div>
-<div class="contact-form-wrap">
-<form action="https://formsubmit.co/abdfarag1110@gmail.com" class="contact-form" enctype="multipart/form-data" id="inspectionForm" method="post"><input name="_captcha" type="hidden" value="false"/><input name="_template" type="hidden" value="table"/><input name="_subject" type="hidden" value="Bunyan Al Azl: website inquiry"/>
-<div aria-hidden="true" class="hp-field">
-<label for="_honey">لا تملأ هذا الحقل</label>
-<input autocomplete="off" id="_honey" name="_honey" tabindex="-1" type="text"/>
-</div>
-<div class="form-row">
-<div class="form-group">
-<label data-i18n="form.nameLabel" for="fullName">الاسم الكامل *</label>
-<input data-i18n-placeholder="form.namePlaceholder" id="fullName" name="name" placeholder="أدخل اسمك الكامل" required="" type="text"/>
-</div>
-<div class="form-group">
-<label data-i18n="form.emailLabel" for="email">البريد الإلكتروني *</label>
-<input data-i18n-placeholder="form.emailPlaceholder" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
-</div>
-</div>
-<div class="form-row">
-<div class="form-group">
-<label data-i18n="form.phoneLabel" for="phone">رقم التواصل (اختياري)</label>
-<input data-i18n-placeholder="form.phonePlaceholder" id="phone" name="phone" placeholder="05xxxxxxxx" type="tel"/>
-</div>
-<div class="form-group">
-<label data-i18n="form.cityLabel" for="city">المدينة أو الحي *</label>
-<input data-i18n-placeholder="form.cityPlaceholder" id="city" name="city" placeholder="مثال: الرياض - حي النرجس" required="" type="text"/>
-</div>
-</div>
-<div class="form-group">
-<label data-i18n="form.serviceLabel" for="service">الخدمة المطلوبة *</label>
-<select id="service" name="service" required="">
-<option data-i18n="service.roof.title" value="roof">عزل الأسطح</option>
-<option data-i18n="service.tank.title" value="tank">عزل الخزانات</option>
-<option data-i18n="service.foam.title" value="foam">عزل الفوم</option>
-<option data-i18n="service.leak.title" value="leak">كشف التسربات</option>
-<option data-i18n="service.restoration.title" value="restoration">الترميم</option>
-</select>
-</div>
-<div class="form-group">
-<label data-i18n="form.descLabel" for="description">تفاصيل المشكلة أو الطلب *</label>
-<textarea data-i18n-placeholder="form.descPlaceholder" id="description" name="message" placeholder="اشرح حالة السطح أو الخزان أو موضع التسرب وأي تفاصيل تساعدنا في المعاينة..." required="" rows="4"></textarea>
-</div>
-<div class="form-group">
-<label data-i18n="form.fileLabel" for="attachment">إرفاق صورة توضيحية (اختياري)</label>
-<input accept="image/*" class="file-input" id="attachment" name="attachment" type="file"/>
-<small class="field-hint" data-i18n="form.fileLimit">يمكنك إرفاق صورة واحدة بحجم يصل إلى 10 ميغابايت.</small>
-</div>
-<div aria-live="polite" class="form-status" id="formStatus" role="status"></div><a data-i18n="form.manual" hidden="" href="mailto:abdfarag1110@gmail.com" id="formFallback">أرسل التفاصيل بالبريد الإلكتروني بدلاً من ذلك</a>
-<button class="btn btn-gold btn-block" id="submitBtn" type="submit">
-<span class="btn-text" data-i18n="form.submit">إرسال الطلب</span>
-<span aria-hidden="true" class="btn-spinner"></span>
-</button>
-</form>
-</div>
-</div>
-</div>
-</section>
+
 </main>
 <!-- ==================== FOOTER ==================== -->
 <footer class="site-footer">
@@ -873,10 +791,9 @@
 <a data-i18n="nav.process" href="#process">رحلة العمل</a>
 <a data-i18n="nav.projects" href="#projects">أعمالنا</a>
 <a data-i18n="nav.faq" href="#faq">الأسئلة الشائعة</a>
-
 </div>
 <div class="footer-contact">
-<a href="mailto:abdfarag1110@gmail.com">abdfarag1110@gmail.com</a>
+
 <p class="footer-copy" data-i18n="footer.copy">© <span id="yearNow"></span> بنيان العزل — جميع الحقوق محفوظة.</p>
 </div>
 </div>
@@ -895,7 +812,7 @@
         a11y:{skip:"تخطى إلى المحتوى الرئيسي"},
         brand:{nameAr:"بنيان العزل",nameEn:"BUNYAN AL AZL"},
         nav:{services:"الخدمات",why:"لماذا بنيان",process:"رحلة العمل",projects:"أعمالنا",faq:"الأسئلة الشائعة"},
-        hero:{eyebrow:"هندسة العزل المائي والحراري للمباني",title:"حماية تبدأ من الأساس… وراحة تدوم.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم",meta3Label:"التواصل المباشر"},
+        hero:{eyebrow:"هندسة العزل المائي والحراري للمباني",title:"حماية تبدأ من الأساس… وراحة تدوم.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم"},
         services:{tag:"الخدمات",heading:"أنظمة عزل متخصصة لكل تفصيلة في المبنى",lead:"نتعامل مع كل خدمة كمنظومة هندسية متكاملة تبدأ بفحص السطح أو الخزان أو موضع التسرب، ثم اختيار النظام المناسب وضمان جودة التحضير والتنفيذ."},
         service:{
           roof:{kicker:"العزل المائي والحراري",title:"عزل الأسطح",desc:"حماية شاملة لأسطح المباني من تسربات مياه الأمطار والعوامل الجوية وأشعة الشمس المباشرة، مع اختيار نظام العزل المناسب لطبيعة السطح.",problemTitle:"المشكلة التي نعالجها",problem:"تسرب المياه عبر الشقوق والفواصل، ارتفاع حرارة الأدوار العليا، وتلف طبقات اللياسة والعزل القديمة.",solutionTitle:"الحل الهندسي",solution:"تهيئة السطح ومعالجة الميول والشقوق، ثم تطبيق نظام العزل المائي والحراري المناسب مع طبقة حماية نهائية.",p1:"الحماية المائية من الرطوبة والأمطار",p2:"تقليل انتقال الحرارة إلى الأدوار السفلية",p3:"تحضير وتنظيف ومعالجة السطح قبل التطبيق",p4:"اختيار نظام العزل الملائم لنوع السطح"},
@@ -907,9 +824,7 @@
         why:{tag:"لماذا بنيان العزل",heading:"لا نبدأ بالتنفيذ قبل أن نفهم المشكلة بدقة",manifesto:"جودة العزل الحقيقية لا تُقاس بسرعة التنفيذ، بل بدقة التشخيص واختيار النظام المناسب والالتزام بمعايير التحضير والتشطيب.",p1Title:"فهم المشكلة قبل العلاج",p1Desc:"نبدأ دائماً بمعاينة الموقع وتحديد أسباب التسرب أو التلف قبل اقتراح أي حل.",p2Title:"اختيار نظام العزل الملائم",p2Desc:"لكل سطح وخزان ظروف مختلفة؛ نختار المواد والأنظمة بناءً على طبيعة الاستخدام وحالة السطح.",p3Title:"الاهتمام بمرحلة التحضير",p3Desc:"تنظيف السطح ومعالجة الشقوق والميول هي أساس استمرارية العزل، ولذلك نمنحها الأولوية القصوى.",p4Title:"جودة التنفيذ والتشطيب",p4Desc:"تطبيق مهني متقن ومراجعة نهائية للأعمال وفق نطاق الخدمة المتفق عليه."},
         process:{tag:"رحلة العمل",heading:"منهجية عمل من خمس خطوات واضحة",s1Title:"استقبال الطلب",s1Desc:"التواصل معنا وتزويدنا بتفاصيل الموقع ونوع الخدمة المطلوبة.",s2Title:"المعاينة والتشخيص",s2Desc:"زيارة الموقع وفحص السطح أو الخزان أو مواضع التسرب بدقة.",s3Title:"تحديد الحل المناسب",s3Desc:"اقتراح نظام العزل أو الترميم الأنسب مع توضيح نطاق العمل.",s4Title:"التنفيذ",s4Desc:"بدء الأعمال وفق خطوات تحضير وتطبيق احترافية.",s5Title:"المراجعة والتسليم",s5Desc:"مراجعة جودة التنفيذ والتسليم حسب نطاق الخدمة المتفق عليه."},
         projects:{tag:"مشاريع وأعمال",heading:"معرض الأعمال والأنظمة المنفذة",disclaimer:"ملاحظة: الصور المعروضة هي مراجع توضيحية لأنظمة العزل والترميم، وسيتم تحديثها بصور المشاريع الفعلية فور توفرها.",cat1:"عزل مائي وحراري",item1:"أنظمة عزل الأسطح",cat2:"بولي يوريثان",item2:"تطبيقات عزل الفوم",cat3:"خزانات المياه",item3:"حماية الخزانات الداخلية والخارجية",cat4:"ترميم ومعالجة",item4:"إصلاح التشققات والتشطيب"},
-        faq:{tag:"الأسئلة الشائعة",heading:"إجابات واضحة حول خدماتنا وطريقة العمل",q1:"كيف يتم اختيار نظام عزل الأسطح المناسب؟",a1:"يعتمد الاختيار على نوع السطح وحالته ودرجة تعرضه للحرارة والرطوبة؛ نقوم بالمعاينة أولاً ثم نوصي بالنظام الأنسب مثل الفوم أو الأنظمة السائلة/اللفائف حسب الحالة.",q2:"هل يمكن عزل الخزانات من الداخل والخارج؟",a2:"نعم، يتم تقييم حالة الخزان أولاً ثم تحديد ما إذا كان العزل الداخلي أو الخارجي أو كليهما هو الحل الأنسب مع اختيار مواد ملائمة.",q3:"ما هي مزايا عزل الفوم مقارنة بالطرق التقليدية؟",a3:"يوفر الفوم تغطية متجانسة بدون فواصل ويلتصق بالأسطح غير المنتظمة، مما يمنح أداءً حرارياً ممتازاً وحماية مائية عند تطبيق المنظومة المناسبة.",q4:"كيف يتم كشف مصدر التسرب بدقة؟",a4:"نبدأ بفحص مرئي منظم للمناطق المشتبه بها وتتبع آثار الرطوبة ومسارات المياه، ثم نحدد الإجراءات المناسبة لتشخيص المصدر بدقة قبل الإصلاح.",q5:"متى أحتاج إلى خدمات الترميم؟",a5:"عند ظهور تشققات في الخرسانة أو تقشر في اللياسة أو تدهور أسطح المباني بسبب الرطوبة أو الإهمال، حيث يتم تقييم الضرر وإصلاحه وإعادة التشطيب.",q6:"كيف أطلب معاينة أو عرض سعر؟",a6:"يمكنك تعبئة نموذج طلب المعاينة في الموقع أدناه واختيار الخدمة المطلوبة، وسنعاود التواصل معك عبر البريد الإلكتروني أو الهاتف إن تم تزويدنا به.",q7:"ما هي المعلومات المطلوبة لتقدير نطاق العمل؟",a7:"نوع الخدمة، المدينة أو الحي، وصف المشكلة أو مساحة السطح التقريبية، وأي صور متاحة للموقع تساعدنا في فهم الحالة قبل المعاينة.",q8:"هل تشمل الخدمة مراجعة ما بعد التنفيذ؟",a8:"تتم مراجعة الأعمال عند التسليم وفق نطاق الخدمة المتفق عليه، وأي متابعة إضافية يتم تحديدها بوضوح ضمن اتفاق العمل."},
-        contact:{tag:"تواصل معنا",heading:"اطلب معاينة أو استشارة لموقعك",lead:"أرسل تفاصيل الموقع والخدمة المطلوبة وسيتواصل معك فريق بنيان العزل لمناقشة الخطوات التالية.",emailLabel:"البريد الإلكتروني للاستفسارات"},
-        form:{nameLabel:"الاسم الكامل *",namePlaceholder:"أدخل اسمك الكامل",emailLabel:"البريد الإلكتروني *",emailPlaceholder:"name@example.com",phoneLabel:"رقم التواصل (اختياري)",phonePlaceholder:"05xxxxxxxx",cityLabel:"المدينة أو الحي *",cityPlaceholder:"مثال: الرياض - حي النرجس",serviceLabel:"الخدمة المطلوبة *",descLabel:"تفاصيل المشكلة أو الطلب *",descPlaceholder:"اشرح حالة السطح أو الخزان أو موضع التسرب وأي تفاصيل تساعدنا في المعاينة...",fileLabel:"إرفاق صورة توضيحية (اختياري)",fileHint:"يمكنك إرفاق صورة للموقع إن توفرت لتسريع فهم الحالة.",submit:"إرسال الطلب",sending:"جاري الإرسال...",success:"تم إرسال طلبك بنجاح. سنتواصل معك في أقرب وقت عبر البريد الإلكتروني.",error:"تعذر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى أو التواصل مباشرة عبر البريد الإلكتروني.",validation:"يرجى تعبئة جميع الحقول المطلوبة بشكل صحيح."},
+        faq:{tag:"الأسئلة الشائعة",heading:"إجابات واضحة حول خدماتنا وطريقة العمل",q1:"كيف يتم اختيار نظام عزل الأسطح المناسب؟",a1:"يعتمد الاختيار على نوع السطح وحالته ودرجة تعرضه للحرارة والرطوبة؛ نقوم بالمعاينة أولاً ثم نوصي بالنظام الأنسب مثل الفوم أو الأنظمة السائلة/اللفائف حسب الحالة.",q2:"هل يمكن عزل الخزانات من الداخل والخارج؟",a2:"نعم، يتم تقييم حالة الخزان أولاً ثم تحديد ما إذا كان العزل الداخلي أو الخارجي أو كليهما هو الحل الأنسب مع اختيار مواد ملائمة.",q3:"ما هي مزايا عزل الفوم مقارنة بالطرق التقليدية؟",a3:"يوفر الفوم تغطية متجانسة بدون فواصل ويلتصق بالأسطح غير المنتظمة، مما يمنح أداءً حرارياً ممتازاً وحماية مائية عند تطبيق المنظومة المناسبة.",q4:"كيف يتم كشف مصدر التسرب بدقة؟",a4:"نبدأ بفحص مرئي منظم للمناطق المشتبه بها وتتبع آثار الرطوبة ومسارات المياه، ثم نحدد الإجراءات المناسبة لتشخيص المصدر بدقة قبل الإصلاح.",q5:"متى أحتاج إلى خدمات الترميم؟",a5:"عند ظهور تشققات في الخرسانة أو تقشر في اللياسة أو تدهور أسطح المباني بسبب الرطوبة أو الإهمال، حيث يتم تقييم الضرر وإصلاحه وإعادة التشطيب.",q7:"ما هي المعلومات المطلوبة لتقدير نطاق العمل؟",a7:"نوع الخدمة، المدينة أو الحي، وصف المشكلة أو مساحة السطح التقريبية، وأي صور متاحة للموقع تساعدنا في فهم الحالة قبل المعاينة.",q8:"هل تشمل الخدمة مراجعة ما بعد التنفيذ؟",a8:"تتم مراجعة الأعمال عند التسليم وفق نطاق الخدمة المتفق عليه، وأي متابعة إضافية يتم تحديدها بوضوح ضمن اتفاق العمل."},
         footer:{copy:"© جميع الحقوق محفوظة — بنيان العزل."}
       },
       en: {
@@ -917,7 +832,7 @@
         a11y:{skip:"Skip to main content"},
         brand:{nameAr:"BUNYAN AL AZL",nameEn:"BUNYAN AL AZL"},
         nav:{services:"Services",why:"Why Bunyan",process:"Our Process",projects:"Our Work",faq:"FAQ"},
-        hero:{eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protection That Starts at the Foundation. Peace of Mind That Lasts.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration",meta3Label:"Direct Contact"},
+        hero:{eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protection That Starts at the Foundation. Peace of Mind That Lasts.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration"},
         services:{tag:"Services",heading:"Specialized Insulation Systems for Every Building Detail",lead:"We treat each service as an integrated engineering system starting with inspecting the roof, tank, or leak source, selecting the right system, and ensuring preparation and execution quality."},
         service:{
           roof:{kicker:"Waterproofing & Thermal Protection",title:"Roof Insulation",desc:"Comprehensive protection for building rooftops against rainwater infiltration, weather exposure, and direct sunlight, selecting the appropriate system for each roof.",problemTitle:"The Problem We Solve",problem:"Water seepage through cracks and joints, elevated heat transfer to upper floors, and deterioration of old plaster and insulation layers.",solutionTitle:"Our Engineering Solution",solution:"Surface preparation, slope and crack treatment, followed by applying the suitable waterproofing and thermal insulation system with a protective finishing layer.",p1:"Water protection against moisture and rain",p2:"Reducing heat transfer to lower floors",p3:"Cleaning and preparing the surface prior to application",p4:"Selecting the right system for the roof type"},
@@ -929,15 +844,11 @@
         why:{tag:"Why Bunyan Al Azl",heading:"We Never Start Execution Before Understanding the Problem",manifesto:"True insulation quality is not measured by speed, but by diagnostic accuracy, choosing the right system, and adhering to preparation and finishing standards.",p1Title:"Understanding Before Treatment",p1Desc:"We always start with a site inspection to identify the root cause of leakage or damage before proposing any solution.",p2Title:"Selecting the Right System",p2Desc:"Every roof and tank has different conditions; we select materials and systems based on usage and surface condition.",p3Title:"Preparation Discipline",p3Desc:"Surface cleaning, crack treatment, and slope correction are the foundation of lasting insulation—so we prioritize them.",p4Title:"Execution & Finishing Quality",p4Desc:"Professional application and final review of works according to the agreed scope of service."},
         process:{tag:"Our Process",heading:"A Clear Five-Step Engineering Workflow",s1Title:"Initial Request",s1Desc:"Contact us and share your site details and required service.",s2Title:"Inspection & Diagnosis",s2Desc:"On-site visit to accurately inspect the roof, tank, or leak location.",s3Title:"Solution Selection",s3Desc:"Recommending the most suitable insulation or restoration system and defining scope.",s4Title:"Professional Execution",s4Desc:"Carrying out works with disciplined preparation and application steps.",s5Title:"Final Review",s5Desc:"Reviewing execution quality and handover within the agreed scope of service."},
         projects:{tag:"Our Work",heading:"Gallery of Systems & Applications",disclaimer:"Note: Displayed photographs are illustrative references of insulation and restoration systems and will be updated with actual company project photos once available.",cat1:"Waterproofing & Thermal",item1:"Roof Insulation Systems",cat2:"Polyurethane",item2:"Foam Insulation Applications",cat3:"Water Tanks",item3:"Internal & External Tank Protection",cat4:"Restoration & Repair",item4:"Crack Repair & Finishing"},
-        faq:{tag:"FAQ",heading:"Clear Answers About Our Services & Workflow",q1:"How is the right roof insulation system chosen?",a1:"Selection depends on roof type, condition, and exposure to heat and moisture. We inspect first, then recommend the most suitable system such as foam or liquid/membrane systems as appropriate.",q2:"Can water tanks be insulated internally and externally?",a2:"Yes, tank condition is assessed first to determine whether internal, external, or both applications are best suited with compatible materials.",q3:"What are the advantages of foam insulation compared to traditional methods?",a3:"Foam provides seamless coverage without joints and adheres to irregular surfaces, offering strong thermal performance and water protection when applied as a complete system.",q4:"How is the leak source accurately detected?",a4:"We begin with a structured visual inspection of suspected areas and trace moisture paths before determining the appropriate diagnostic steps prior to repair.",q5:"When do I need building restoration services?",a5:"When concrete cracks, plaster peeling, or surface deterioration appear due to moisture or neglect; damage is assessed, repaired, and refinished.",q6:"How do I request an inspection or quotation?",a6:"Fill out the inspection request form below and select the required service. We will follow up via email or phone if provided.",q7:"What information is needed to estimate the scope of work?",a7:"Service type, city or district, problem description or approximate roof area, and any available site photos to help us understand the condition before inspection.",q8:"Does the service include post-execution review?",a8:"Works are reviewed at handover within the agreed scope of service, and any additional follow-up is clearly defined in the work agreement."},
-        contact:{tag:"Contact Us",heading:"Request an Inspection or Consultation",lead:"Send your site details and required service, and the Bunyan Al Azl team will get back to you to discuss next steps.",emailLabel:"Inquiry Email"},
-        form:{nameLabel:"Full Name *",namePlaceholder:"Enter your full name",emailLabel:"Email Address *",emailPlaceholder:"name@example.com",phoneLabel:"Contact Number (Optional)",phonePlaceholder:"+9665xxxxxxxx",cityLabel:"City or District *",cityPlaceholder:"e.g., Riyadh - Al Narjis",serviceLabel:"Required Service *",descLabel:"Problem or Request Details *",descPlaceholder:"Describe the roof, tank, or leak condition and any details that help our inspection...",fileLabel:"Attach Reference Image (Optional)",fileHint:"You can attach a site photo if available to speed up assessment.",submit:"Send Request",sending:"Sending...",success:"Your request has been sent successfully. We will contact you soon via email.",error:"Unable to send your request right now. Please try again or contact us directly via email.",validation:"Please complete all required fields correctly."},
+        faq:{tag:"FAQ",heading:"Clear Answers About Our Services & Workflow",q1:"How is the right roof insulation system chosen?",a1:"Selection depends on roof type, condition, and exposure to heat and moisture. We inspect first, then recommend the most suitable system such as foam or liquid/membrane systems as appropriate.",q2:"Can water tanks be insulated internally and externally?",a2:"Yes, tank condition is assessed first to determine whether internal, external, or both applications are best suited with compatible materials.",q3:"What are the advantages of foam insulation compared to traditional methods?",a3:"Foam provides seamless coverage without joints and adheres to irregular surfaces, offering strong thermal performance and water protection when applied as a complete system.",q4:"How is the leak source accurately detected?",a4:"We begin with a structured visual inspection of suspected areas and trace moisture paths before determining the appropriate diagnostic steps prior to repair.",q5:"When do I need building restoration services?",a5:"When concrete cracks, plaster peeling, or surface deterioration appear due to moisture or neglect; damage is assessed, repaired, and refinished.",q7:"What information is needed to estimate the scope of work?",a7:"Service type, city or district, problem description or approximate roof area, and any available site photos to help us understand the condition before inspection.",q8:"Does the service include post-execution review?",a8:"Works are reviewed at handover within the agreed scope of service, and any additional follow-up is clearly defined in the work agreement."},
         footer:{copy:"© All rights reserved — BUNYAN AL AZL."}
       }
     };
 
-    Object.assign(translations.ar.form, {manual:"أرسل التفاصيل بالبريد الإلكتروني بدلاً من ذلك",fileLimit:"يمكنك إرفاق صورة واحدة بحجم يصل إلى 10 ميغابايت.",badFile:"اختر صورة بحجم لا يتجاوز 10 ميغابايت.",pending:"نموذج البريد بانتظار التفعيل. لم يتأكد إرسال رسالتك.",accepted:"استلمت خدمة النموذج طلبك بنجاح.",uncertain:"لم نتمكن من تأكيد إرسال الطلب. لا يزال بإمكانك إرسال التفاصيل بالبريد مباشرة."});
-    Object.assign(translations.en.form, {manual:"Send the details by email instead",fileLimit:"You can attach one image up to 10 MB.",badFile:"Choose an image no larger than 10 MB.",pending:"The form is awaiting activation. Your message has not been confirmed.",accepted:"The form service accepted your request.",uncertain:"We couldn't confirm submission. You can still send your details directly by email."});
     var STORAGE_KEY = "bunyan_lang";
 
     function getByPath(obj, path) {
@@ -1057,63 +968,6 @@
     }
 
     /* =========================================================
-       4) AJAX CONTACT FORM (FormSubmit AJAX — no mailto/redirect)
-       ========================================================= */
-    var FORM_ENDPOINT = "https://formsubmit.co/ajax/abdfarag1110@gmail.com";
-
-    function initContactForm() {
-      const form = document.getElementById("inspectionForm");
-      const submit = document.getElementById("submitBtn");
-      const label = submit.querySelector(".btn-text");
-      const status = document.getElementById("formStatus");
-      const fallback = document.getElementById("formFallback");
-      const i18n = window.BunyanI18n;
-      let busy = false;
-      function setStatus(type, key, offerEmail = false) {
-        status.className = "form-status " + type;
-        status.dataset.i18n = key;
-        status.textContent = i18n.t(key);
-        fallback.hidden = !offerEmail;
-      }
-      form.addEventListener("submit", async function(e) {
-        if (busy || form.elements._honey.value) { e.preventDefault(); return; }
-        const attachment = form.elements.attachment.files[0];
-        if (["name", "city", "message"].some(key => !form.elements[key].value.trim())) {
-          e.preventDefault(); setStatus("error", "form.validation"); return;
-        }
-        if (attachment && (attachment.size > 10000000 || !attachment.type.startsWith("image/"))) {
-          e.preventDefault(); setStatus("error", "form.badFile"); return;
-        }
-        // The documented multipart POST handles file attachments and returns the provider's confirmation page.
-        if (attachment || !window.fetch || !window.AbortController) return;
-        e.preventDefault();
-        busy = submit.disabled = true;
-        submit.classList.add("loading"); label.dataset.i18n = "form.sending"; label.textContent = i18n.t("form.sending");
-        delete status.dataset.i18n; status.className = "form-status"; status.textContent = ""; fallback.hidden = true;
-        const data = new FormData(form); data.delete("attachment");
-        const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 30000);
-        try {
-          const response = await fetch(FORM_ENDPOINT, {method:"POST", headers:{Accept:"application/json"}, body:new URLSearchParams(data), signal:controller.signal});
-          const result = await response.json();
-          const message = String(result && result.message || "");
-          if (/activat|confirm(?:ation)? link|verify|unverified/i.test(message)) {
-            setStatus("error", "form.pending", true);
-          } else if (response.ok && result && (result.success === true || result.success === "true") && /successfully submitted|submitted successfully|successfully sent|sent successfully|thanks for (?:the|your) submission/i.test(message)) {
-            setStatus("success", "form.accepted"); form.reset();
-          } else {
-            setStatus("error", "form.uncertain", true);
-          }
-        } catch (error) {
-          setStatus("error", "form.uncertain", true);
-        } finally {
-          clearTimeout(timer); busy = submit.disabled = false; submit.classList.remove("loading");
-          label.dataset.i18n = "form.submit"; label.textContent = i18n.t("form.submit");
-        }
-      });
-    }
-
-    /* =========================================================
        5) BOOTSTRAP
        ========================================================= */
     document.addEventListener("DOMContentLoaded", function () {
@@ -1130,7 +984,6 @@
 
       initUI();
       initAnimations();
-      initContactForm();
     });
   })();
   </script>
